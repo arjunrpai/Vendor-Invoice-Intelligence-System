@@ -4,9 +4,9 @@
 ## Demo
 Here is a quick look at the Vendor Invoice Intelligence Portal:
 
-![App Demo 1](Image/image1.png)
-![App Demo 2](Image/image2.png)
-![App Demo 3](Image/image3.png)
+![App Demo 1](/image1.png)
+![App Demo 2](/image2.png)
+![App Demo 3](/image3.png)
 
 
 ## Table of Contents
